@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+app/server.log
+*.log
+
+# Environments
+.env
+.venv
+env/
+ENV/
