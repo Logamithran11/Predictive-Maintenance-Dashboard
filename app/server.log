@@ -1,0 +1,137 @@
+2026-06-14 17:17:53,768 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:18:27,368 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:18:27,377 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:18:27,410 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0009, Latency: 32.47ms)
+2026-06-14 17:18:27,415 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 145.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:18:27,423 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0289, Latency: 7.46ms) | DRIFT DETECTED: Temperature value outside nominal training bounds.
+2026-06-14 17:18:27,427 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:18:27,431 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-sagemaker-1781437707, Platform=sagemaker, Instance=ml.t2.medium
+2026-06-14 17:22:11,985 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:22:16,751 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:22:18,199 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:22:18,261 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:22:27,862 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=100, max_depth=6
+2026-06-14 17:22:28,642 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9200
+2026-06-14 17:22:30,768 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:22:30,811 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0009, Latency: 42.44ms)
+2026-06-14 17:22:39,804 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=380, max_depth=10
+2026-06-14 17:22:42,346 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9167
+2026-06-14 17:22:44,462 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:22:44,557 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0000, Latency: 93.47ms)
+2026-06-14 17:22:55,452 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 1170.0}
+2026-06-14 17:22:55,557 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0079, Latency: 104.40ms)
+2026-06-14 17:22:57,600 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1170.0}
+2026-06-14 17:22:57,854 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0193, Latency: 253.53ms)
+2026-06-14 17:22:59,997 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 10.0, 'vibration': 0.5, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1170.0}
+2026-06-14 17:23:00,109 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0930, Latency: 110.91ms) | DRIFT DETECTED: Temperature value outside nominal training bounds.
+2026-06-14 17:23:03,361 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 10.0, 'vibration': 2.38, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1170.0}
+2026-06-14 17:23:03,461 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0947, Latency: 98.38ms) | DRIFT DETECTED: Temperature value outside nominal training bounds., Vibration value outside nominal training bounds.
+2026-06-14 17:23:16,788 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-vertex_ai-1781437996, Platform=vertex_ai, Instance=n1-standard-2
+2026-06-14 17:23:22,809 [INFO] PredictiveMaintenance - Deployment dep-vertex_ai-1781437996 transition from Initializing -> Deploying.
+2026-06-14 17:23:25,945 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=100, max_depth=15
+2026-06-14 17:23:26,997 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9067
+2026-06-14 17:23:29,111 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 10.0, 'vibration': 2.38, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1170.0}
+2026-06-14 17:23:29,154 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.1300, Latency: 41.83ms) | DRIFT DETECTED: Temperature value outside nominal training bounds., Vibration value outside nominal training bounds.
+2026-06-14 17:23:32,802 [INFO] PredictiveMaintenance - Deployment dep-vertex_ai-1781437996 is now ACTIVE at endpoint: https://us-central1-aiplatform.googleapis.com/v1/projects/predictive-maintenance/locations/us-central1/endpoints/dep-vertex_ai-1781437996:predict
+2026-06-14 17:23:41,587 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-vertex_ai-1781438021, Platform=vertex_ai, Instance=n1-standard-2
+2026-06-14 17:23:47,605 [INFO] PredictiveMaintenance - Deployment dep-vertex_ai-1781438021 transition from Initializing -> Deploying.
+2026-06-14 17:23:57,607 [INFO] PredictiveMaintenance - Deployment dep-vertex_ai-1781438021 is now ACTIVE at endpoint: https://us-central1-aiplatform.googleapis.com/v1/projects/predictive-maintenance/locations/us-central1/endpoints/dep-vertex_ai-1781438021:predict
+2026-06-14 17:24:16,416 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=260, max_depth=4
+2026-06-14 17:24:21,565 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9133
+2026-06-14 17:24:21,979 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-vertex_ai-1781438061, Platform=vertex_ai, Instance=n1-standard-2
+2026-06-14 17:24:23,675 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 10.0, 'vibration': 2.38, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1170.0}
+2026-06-14 17:24:23,969 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0897, Latency: 293.29ms) | DRIFT DETECTED: Temperature value outside nominal training bounds., Vibration value outside nominal training bounds.
+2026-06-14 17:24:26,002 [INFO] PredictiveMaintenance - Deployment dep-vertex_ai-1781438061 transition from Initializing -> Deploying.
+2026-06-14 17:24:37,203 [INFO] PredictiveMaintenance - Deployment dep-vertex_ai-1781438061 is now ACTIVE at endpoint: https://us-central1-aiplatform.googleapis.com/v1/projects/predictive-maintenance/locations/us-central1/endpoints/dep-vertex_ai-1781438061:predict
+2026-06-14 17:26:10,507 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:26:24,562 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:26:25,289 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:26:25,300 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:26:39,242 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=470, max_depth=7
+2026-06-14 17:26:42,167 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9167
+2026-06-14 17:26:44,277 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:26:44,392 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0003, Latency: 112.64ms)
+2026-06-14 17:26:58,357 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 1260.0}
+2026-06-14 17:26:58,474 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0084, Latency: 115.92ms)
+2026-06-14 17:27:00,777 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1260.0}
+2026-06-14 17:27:00,873 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0104, Latency: 94.66ms)
+2026-06-14 17:27:03,256 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 2.28, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1260.0}
+2026-06-14 17:27:03,414 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0337, Latency: 156.23ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:27:04,537 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 43.0, 'vibration': 2.28, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1260.0}
+2026-06-14 17:27:04,716 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0275, Latency: 179.26ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:27:04,720 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 42.5, 'vibration': 2.28, 'humidity': 90.0, 'pressure': 1000.0, 'rotational_speed': 1260.0}
+2026-06-14 17:27:04,874 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0296, Latency: 153.77ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:27:12,108 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-sagemaker-1781438232, Platform=sagemaker, Instance=ml.t2.medium
+2026-06-14 17:27:18,123 [INFO] PredictiveMaintenance - Deployment dep-sagemaker-1781438232 transition from Initializing -> Deploying.
+2026-06-14 17:27:28,135 [INFO] PredictiveMaintenance - Deployment dep-sagemaker-1781438232 is now ACTIVE at endpoint: https://inference.sagemaker.amazonaws.com/v1/models/maintenance:predict
+2026-06-14 17:29:47,858 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:30:05,875 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:30:17,726 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:30:18,130 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:30:18,131 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:30:31,597 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=250, max_depth=5
+2026-06-14 17:30:33,113 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9233
+2026-06-14 17:30:35,229 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:30:35,287 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0025, Latency: 55.84ms)
+2026-06-14 17:30:48,141 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 65.0, 'vibration': 0.25, 'humidity': 40.0, 'pressure': 1000.0, 'rotational_speed': 1800.0}
+2026-06-14 17:30:48,187 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0032, Latency: 45.65ms)
+2026-06-14 17:30:48,925 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 110.0, 'vibration': 1.25, 'humidity': 50.0, 'pressure': 1010.0, 'rotational_speed': 2000.0}
+2026-06-14 17:30:48,960 [INFO] PredictiveMaintenance - Prediction: Failure Detected (Probability: 0.6968, Latency: 34.41ms)
+2026-06-14 17:30:49,845 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 80.0, 'vibration': 0.45, 'humidity': 45.0, 'pressure': 1045.0, 'rotational_speed': 2800.0}
+2026-06-14 17:30:49,930 [INFO] PredictiveMaintenance - Prediction: Failure Detected (Probability: 0.6582, Latency: 84.82ms)
+2026-06-14 17:30:50,883 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 145.0, 'vibration': 0.3, 'humidity': 45.0, 'pressure': 1005.0, 'rotational_speed': 1900.0}
+2026-06-14 17:30:50,953 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0355, Latency: 70.93ms) | DRIFT DETECTED: Temperature value outside nominal training bounds.
+2026-06-14 17:30:55,372 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 0.3, 'humidity': 45.0, 'pressure': 1005.0, 'rotational_speed': 1900.0}
+2026-06-14 17:30:55,445 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0032, Latency: 73.54ms)
+2026-06-14 17:30:56,970 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.29, 'humidity': 45.0, 'pressure': 1005.0, 'rotational_speed': 1900.0}
+2026-06-14 17:30:57,077 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0198, Latency: 105.58ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:30:57,352 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 45.0, 'pressure': 1005.0, 'rotational_speed': 1900.0}
+2026-06-14 17:30:57,425 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0198, Latency: 72.75ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:30:58,717 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 45.0, 'pressure': 958.0, 'rotational_speed': 1900.0}
+2026-06-14 17:30:58,807 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0205, Latency: 90.31ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:31:00,131 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 1900.0}
+2026-06-14 17:31:00,186 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0587, Latency: 53.85ms) | DRIFT DETECTED: Vibration value outside nominal training bounds.
+2026-06-14 17:31:03,062 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 3650.0}
+2026-06-14 17:31:03,145 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0862, Latency: 83.32ms) | DRIFT DETECTED: Vibration value outside nominal training bounds., Rotational speed value outside nominal training bounds.
+2026-06-14 17:31:03,183 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 3620.0}
+2026-06-14 17:31:03,250 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0862, Latency: 66.90ms) | DRIFT DETECTED: Vibration value outside nominal training bounds., Rotational speed value outside nominal training bounds.
+2026-06-14 17:31:16,636 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-sagemaker-1781438476, Platform=sagemaker, Instance=ml.m5.large
+2026-06-14 17:31:22,660 [INFO] PredictiveMaintenance - Deployment dep-sagemaker-1781438476 transition from Initializing -> Deploying.
+2026-06-14 17:31:32,659 [INFO] PredictiveMaintenance - Deployment dep-sagemaker-1781438476 is now ACTIVE at endpoint: https://inference.sagemaker.amazonaws.com/v1/models/maintenance:predict
+2026-06-14 17:32:18,339 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 3620.0}
+2026-06-14 17:32:18,401 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0862, Latency: 61.18ms) | DRIFT DETECTED: Vibration value outside nominal training bounds., Rotational speed value outside nominal training bounds.
+2026-06-14 17:32:30,564 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 3620.0}
+2026-06-14 17:32:30,624 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0862, Latency: 60.20ms) | DRIFT DETECTED: Vibration value outside nominal training bounds., Rotational speed value outside nominal training bounds.
+2026-06-14 17:32:31,546 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 3620.0}
+2026-06-14 17:32:31,623 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0862, Latency: 76.64ms) | DRIFT DETECTED: Vibration value outside nominal training bounds., Rotational speed value outside nominal training bounds.
+2026-06-14 17:32:31,913 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 88.0, 'vibration': 2.4, 'humidity': 86.0, 'pressure': 958.0, 'rotational_speed': 3620.0}
+2026-06-14 17:32:32,010 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0862, Latency: 97.47ms) | DRIFT DETECTED: Vibration value outside nominal training bounds., Rotational speed value outside nominal training bounds.
+2026-06-14 17:40:08,719 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:42:48,627 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:43:07,703 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:43:07,709 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:43:07,733 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0025, Latency: 23.68ms)
+2026-06-14 17:43:07,736 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 145.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:43:07,750 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0389, Latency: 12.72ms) | DRIFT DETECTED: Temperature value outside nominal training bounds.
+2026-06-14 17:43:07,753 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:43:07,756 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-sagemaker-1781439187, Platform=sagemaker, Instance=ml.t2.medium
+2026-06-14 17:46:03,898 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:46:48,109 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:47:43,844 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:48:26,521 [INFO] PredictiveMaintenance - Existing model loaded successfully on startup.
+2026-06-14 17:48:56,474 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:48:56,481 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:48:56,514 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0025, Latency: 28.75ms)
+2026-06-14 17:48:56,517 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 145.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:48:56,532 [WARNING] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0389, Latency: 14.49ms) | DRIFT DETECTED: Temperature value outside nominal training bounds.
+2026-06-14 17:48:56,535 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:48:56,539 [INFO] PredictiveMaintenance - Simulating deployment: ID=dep-sagemaker-1781439536, Platform=sagemaker, Instance=ml.t2.medium
+2026-06-14 17:49:24,481 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:54:28,025 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:58:41,895 [INFO] PredictiveMaintenance - Dashboard requested.
+2026-06-14 17:58:41,956 [INFO] PredictiveMaintenance - Fetching model metrics.
+2026-06-14 17:58:42,236 [INFO] PredictiveMaintenance - Cloud profiles requested.
+2026-06-14 17:58:51,772 [INFO] PredictiveMaintenance - Retraining model requested with n_estimators=330, max_depth=6
+2026-06-14 17:58:54,379 [INFO] PredictiveMaintenance - Model retrained successfully. Accuracy: 0.9200
+2026-06-14 17:58:56,483 [INFO] PredictiveMaintenance - Running prediction with features: {'temperature': 70.0, 'vibration': 0.5, 'humidity': 50.0, 'pressure': 1000.0, 'rotational_speed': 2000.0}
+2026-06-14 17:58:56,563 [INFO] PredictiveMaintenance - Prediction: Normal Operations (Probability: 0.0008, Latency: 78.76ms)
